@@ -18,7 +18,7 @@ Si le preguntas a la IA cuánto cobrar, te contesta sin saber qué vendes, quié
 <picture><source media="(max-width: 600px)" srcset="arte/conoce-tu-negocio-instala-cel.webp"><img src="arte/conoce-tu-negocio-instala.webp" width="100%" alt="Tres pasos: descarga el ZIP, prende Code execution and file creation y súbela en Plugins, Add, Upload plugin."></picture>
 
 1. [Descarga el ZIP](https://github.com/Comunidad-OPR/conoce-tu-negocio/releases/latest/download/conoce-tu-negocio.zip) y no lo descomprimas.
-2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation**.
+2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
 3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra a **Skills**, toca **+**, **Create skill** y **Upload a skill**.
 
 Luego abre un chat y escribe:
