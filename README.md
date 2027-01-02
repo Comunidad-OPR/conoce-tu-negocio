@@ -1,11 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="arte/conoce-tu-negocio-portada-cel.webp"><img src="arte/conoce-tu-negocio-portada.webp" width="100%" alt="Conoce tu negocio, skill gratis de OPR. La ficha de una estética canina de ejemplo: qué vende, quién le compra y por qué regresan."></picture>
 
 <p align="center">
-  <a href="https://github.com/Comunidad-OPR/conoce-tu-negocio/releases/latest/download/conoce-tu-negocio.zip"><img src="arte/boton-descargar.webp" height="52" alt="Descargar gratis"></a>
-  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usarla en ChatGPT"></a>
+  <a href="#instálala-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
+  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usar en ChatGPT"></a>
 </p>
 
-<p align="center">Para descargarla no necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center">Gratis. No necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
 
 **Te hace unas diez preguntas, una por una, y te deja una página con todo tu negocio para que la IA ya no te conteste cosas generales.**
 
@@ -31,7 +32,7 @@ Usa la skill conoce-tu-negocio. Tengo una estética canina en Apodaca.
 
 ## Úsala en ChatGPT
 
-Ahí no se instala. Sube el ZIP a un chat nuevo y escribe:
+Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/conoce-tu-negocio/releases/latest/download/conoce-tu-negocio.zip), súbelo a un chat nuevo y escribe:
 
 ```
 Abre este ZIP, lee SKILL.md y sigue sus instrucciones. Tengo una estética canina en Apodaca.
