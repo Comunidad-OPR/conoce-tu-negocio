@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="arte/conoce-tu-negocio-portada-cel.webp"><img src="arte/conoce-tu-negocio-portada.webp" width="100%" alt="Conoce tu negocio, skill gratis de OPR. La ficha de una estética canina de ejemplo: qué vende, quién le compra y por qué regresan."></picture>
+<picture><source media="(max-width: 600px)" srcset="arte/conoce-tu-negocio-portada-cel.webp"><img src="arte/conoce-tu-negocio-portada.webp" width="100%" alt="Conoce tu negocio, skill gratis de OPR Solutions: una ficha para que la IA no empiece de cero. La ficha de Tienda Brisa trae qué vende, precios, horario y lo que falta averiguar."></picture>
 
 <p align="center">
   <a href="#instálala-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
